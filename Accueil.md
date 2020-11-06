@@ -1,27 +1,27 @@
-# Firefox & Thunderbird backup and restore
+# Sauvegarde et restauration de Firefox & Thunderbird
 [To English Home page](https://github.com/bb84000/foxbirdbackup/wiki)
 
-FoxBirdBackup is a program to save and restore Mozilla Firefox and Thunderbird profiles.
+FoxBirdBackup est un programme de sauvegarde et restauration des profils Mozilla Firefox et Thunderbird. 
 
-![FoxBirdBackup](https://raw.githubusercontent.com/bb84000/foxbirdbackup/master/images/foxbirdbackup_en.jpg)
+![FoxBirdBackup](https://raw.githubusercontent.com/bb84000/foxbirdbackup/master/images/foxbirdbackup_fr.jpg)
 
 ### INSTALLATION
-Windows : [Download archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), extract and run InstallFoxBirdbackup, then follow instructions of the setup program.
-Linux : Compile and install.
+Windows : [Download archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), Dans l'Explorateur Windows, exécuter InstallFoxBirdbackup.exe et suivre les instructions du programme d'installation.
+Linux : Compiler et installer.
 
-### OPERATION
+### FONCTIONNEMENT
 
-First select Firefox od Thunderbird operation. 
-The program operates in English unless you have setup a French language in the OS settings.
-The first panel, Backup creation and importation, lists current user profiles. User can backup or modify a profile and import an external backup archive. Imported archives are then listed in the second panel. Changes include change of profile name and default activation of a profile.
+Sélectionner d'abord Firefox ou Thunderbird. 
+Le programme fonctionne en Français si vous avez choisi une langue française dans la configuration du système.
+Le premier onglet, Création et importation de sauvegardes, liste les profils de l'utilisateur courant. L'utilisateur peut sauvegarder ou modifier un profil, et importer une sauvegarde archivée externe. Les archives importée sont ensuite listées dans le second onglet. Les modifications comprennent le changement du nom du profil et l'activation par défaut d'un profil.
 
-The second panel, Restoration and backup management, lists backups previously done or imported. User can restore a backup in the profile location or in another location. If the user choose to not overwerite the current profile, the program creates and activate a new profile. User can export a backup on a different folder or drive.
+Le second onglet, Restauration et exportation de sauvegardes, liste les sauvegardes précédemment effectuées ou importées. L'utilisateur peut restaurer une sauvegarde a l'emplacement du profil actuel ou a un autre emplacement. Si l'utilisateur choisit de ne pas écraser le profil actuel, le programme crée et active un nouveau profil. L'utilisateur peut exporter une sauvegarde archivée dans un dossier ou un disque différent.
 
-### UNINSTALLATION
+### DESINSTALLATION
 
-Windows : Use Installation/Uninstallation procedure in Control Panel to uninstall the program.
-Linux: Delete application files.
+Windows : Utiliser la procédure d'Installation/Désinstallation de Windows dans le Panneau de Configuration pour désinstaller le programme.
+Linux: Effacer les fichiers de l'application.
 
 ### ATTENTION !
-Use FoxBirdBackup at your own risks. Profiles manipulation can corrupt or lose critical data.
-Firefox and Thunderbird brands are property of Mozilla Fundation. 
+Utilisez FoxBirdBackup à vos risques et périls. La manipulation des profils peut corrompre ou détruire des données critiques.
+Firefox et Thunderbird sont la propriété de la Fondation Mozilla. 
