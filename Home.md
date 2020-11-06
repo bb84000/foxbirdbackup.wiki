@@ -11,7 +11,7 @@ Linux : Compile and install.
 
 ### OPERATION
 
-First select Firefox od Thunderbird operation. 
+First select Firefox or Thunderbird operation. 
 The program operates in English unless you have setup a French language in the OS settings.
 The first panel, Backup creation and importation, lists current user profiles. User can backup or modify a profile and import an external backup archive. Imported archives are then listed in the second panel. Changes include change of profile name and default activation of a profile.
 
