@@ -6,8 +6,8 @@ FoxBirdBackup est un programme de sauvegarde et restauration des profils Mozilla
 ![FoxBirdBackup](https://raw.githubusercontent.com/bb84000/foxbirdbackup/master/images/foxbirdbackup_fr.jpg)
 
 ### INSTALLATION
-Windows : [Télécharger l'archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), Dans l'Explorateur Windows, exécuter InstallFoxBirdbackup.exe et suivre les instructions du programme d'installation.
-Linux : Compiler et installer.
+Windows : [Télécharger l'archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), Dans l'Explorateur Windows, exécuter InstallFoxBirdbackup.exe et suivre les instructions du programme d'installation.<br>
+Linux : [Télécharger l'archive](https://github.com/bb84000/foxbirdbackup/raw/refs/heads/master/foxbirdbackup.tar.gz) et extraire dans un dossier.
 
 ### FONCTIONNEMENT
 
