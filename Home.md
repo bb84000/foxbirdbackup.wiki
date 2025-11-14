@@ -6,8 +6,8 @@ FoxBirdBackup is a program to save and restore Mozilla Firefox and Thunderbird p
 ![FoxBirdBackup](https://raw.githubusercontent.com/bb84000/foxbirdbackup/master/images/foxbirdbackup_en.jpg)
 
 ### INSTALLATION
-Windows : [Download archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), extract and run InstallFoxBirdbackup, then follow instructions of the setup program.
-Linux : Compile and install.
+Windows : [Download archive](https://github.com/bb84000/foxbirdbackup/raw/master/foxbirdbackup.zip), extract and run InstallFoxBirdbackup, then follow instructions of the setup program.<br>
+Linux : [Download archive](https://github.com/bb84000/foxbirdbackup/raw/refs/heads/master/foxbirdbackup.tar.gz) and extract in a folder.
 
 ### OPERATION
 
